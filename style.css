@@ -1,0 +1,35 @@
+html {
+        font-family: "Comic Sans MS", "Comic Sans", "Arial", sans-serif;
+    }
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Papyrus";
+    color: purple;
+    }
+ul{
+    list-style-type: none;
+    background-color: grey;
+    margin: 0;
+    padding: 0;
+    color: black;
+}
+
+li{
+    display: inline-block;
+    padding: 16px;
+    margin: 0;
+    }
+
+a{
+    color: inherit;
+}
+
+a:hover {
+    background-color: #AAA;
+}
+
+footer{
+    background-color: #ddd;
+    font-family: #555'Courier New', Courier, monospace;
+    text-align: center;
+    padding: 16px;
+}
